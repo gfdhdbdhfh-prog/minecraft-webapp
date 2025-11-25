@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Подтверждение Minecraft</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 mymineserver.ru</h1>
+        <p>Подтвердите аккаунт, чтобы получить доступ к серверу.</p>
+
+        <div id="start-screen">
+            <button id="start-btn">Начать</button>
+        </div>
+
+        <div id="form-screen" class="hidden">
+            <label>ФИО</label>
+            <input type="text" id="fullname" placeholder="Иванов Иван Иванович" />
+
+            <label>Серия и номер паспорта</label>
+            <input type="text" id="passport" placeholder="12 34 567890" />
+
+            <button id="submit-btn">Отправить заявку</button>
+        </div>
+
+        <div id="status-screen" class="hidden">
+            <p id="status-text">Ожидаем данные...</p>
+            <button id="back-btn">Назад</button>
+        </div>
+    </div>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
